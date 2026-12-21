@@ -3,6 +3,43 @@
   "name": "Build a landing page for my",
   "createdAt": "2026-12-21T20:49:22.310Z",
   "filename": "2c094a59-87d6-444a-92bf-f1b733fc321a.json",
-  "geminiStarted": false,
-  "messages": []
+  "geminiStarted": true,
+  "messages": [
+    {
+      "id": "14ddfdfb-a743-43c2-871e-ec5b645771a8",
+      "role": "user",
+      "content": "Build a landing page for my business",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-21T20:52:53.651Z",
+      "sender": "ios",
+      "is_cancelled": false
+    },
+    {
+      "id": "48454f14-42d5-4017-9650-5da5e8121285",
+      "role": "agent",
+      "content": "I checked the repository and it's currently empty, so I'd love a few quick details before building your landing page:\n\n1. **Business name & what you do** — industry, core product or service, and a tagline (if you have one).\n2. **Primary goal / CTA** — what should visitors do? (e.g. book a call, request a quote, sign up, buy now, join a waitlist)\n3. **Key details to feature** — any specific offerings, pricing, testimonials, location, contact email, or social links. (If you don't have copy yet, I can draft realistic placeholder text you can swap in later.)\n4. **Style & colors** — any vibe or brand colors you prefer (e.g. clean & minimal, bold & dark, warm & editorial).\n5. **Tech stack** — plain HTML/CSS/JS (easy to host directly on GitHub Pages) or a framework like React/Vite?\n\nShare as much or as little as you have—even a one-sentence description is enough to get started!",
+      "status": "completed",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": "14ddfdfb-a743-43c2-871e-ec5b645771a8",
+      "created_at": "2026-12-21T20:53:03.394Z",
+      "sender": "macOS",
+      "is_cancelled": false
+    },
+    {
+      "id": "627236b6-ad67-4a97-8f8f-1394cbef582b",
+      "role": "user",
+      "content": "All above",
+      "status": "pending",
+      "model": "gemini-helium-high",
+      "client_type": "gemini-bridge",
+      "parent_message_id": null,
+      "created_at": "2026-12-21T20:53:20.845Z",
+      "sender": "ios",
+      "is_cancelled": false
+    }
+  ]
 }
